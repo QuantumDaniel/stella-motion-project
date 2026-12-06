@@ -1,5 +1,10 @@
 # 🌌 Stella Motion Project
 
+**Note**:
+ The original dataset (stella.txt) is not included in this repository because it is excluded through .gitignore.
+
+To run the MATLAB scripts successfully, you need to obtain the original dataset and place it inside the data/ directory.
+
 **Studying the Motion of a Star Relative to the Earth Using MATLAB**
 
 ## 📖 Overview

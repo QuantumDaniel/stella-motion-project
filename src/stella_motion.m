@@ -1,1 +1,1 @@
-% this is a stella motion projectand it is my first project
+data = str2num(fileread('data/stella.txt'));

@@ -1,0 +1,3 @@
+data = str2d(fileread('data/stella.txt'));
+
+disp(data(7))
