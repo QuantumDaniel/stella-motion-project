@@ -1,4 +1,13 @@
 spectra = str2num(fileread('data/stella.txt'));
+starnames = [
+    "HD  30584"
+    "HD  10032"
+    "HD  64191"
+    "HD   5211"
+    "HD  56030"
+    "HD  94028"
+    "SAO102986"
+    ];
 
 nObs = size(spectra,1);
 lambdaStart = 630.02;
@@ -42,4 +51,6 @@ for v = 1:7
 
 end
 hold off
-T
+legend(starnames)
+
+% movaway = starnames(speed>0);

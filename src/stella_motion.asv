@@ -53,5 +53,4 @@ end
 hold off
 legend(starnames)
 
-
-
+movaway = starnames(speed>0);
