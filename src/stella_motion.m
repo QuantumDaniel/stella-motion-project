@@ -14,7 +14,7 @@ xlabel('Wavelength');
 ylabel('Intensity');
 
 %getting the minimum value of s an its index
-[sHa,idx] = min(s);
+[sHa,idx] = min(spectra);
 lambdaHa = lambda(idx);
 
 %adding a marker
@@ -25,3 +25,21 @@ hold off
 %calculating the red shift factor and speed
 z = (lambdaHa/656.28)-1;
 speed = z*299792.458;
+
+%loop to generate for number of stars
+
+for v = 1:7
+    s = spectra(:,v);
+
+    if speed(v) <= 0
+        plot(lambda,s,"--")
+        hold on
+    elseif speed(v)>0
+        plot(lambda,s,LineWidth=3)
+
+
+    end
+
+end
+hold off
+T
